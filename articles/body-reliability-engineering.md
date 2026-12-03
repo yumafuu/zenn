@@ -3,7 +3,8 @@ title: "身体 Reliability Engineering"
 emoji: "🛌"
 type: "idea"
 topics: ["健康", "sre", "習慣化"]
-published: false
+published: true
+published_at: "2026-12-03 12:00"
 publication_name: "knowledgework"
 ---
 
