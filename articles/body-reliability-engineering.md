@@ -7,6 +7,10 @@ published: false
 publication_name: "knowledgework"
 ---
 
+:::message
+この記事は [ナレッジワーク Advent Calendar 2026](https://zenn.dev/knowledgework/articles/ae6d620684f4dc) 3日目の記事です。
+:::
+
 # はじめに
 
 お久しぶりです yuma です。
