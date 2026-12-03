@@ -4,6 +4,7 @@ emoji: "🛌"
 type: "idea"
 topics: ["健康", "sre", "習慣化"]
 published: false
+publication_name: "knowledgework"
 ---
 
 :::message
