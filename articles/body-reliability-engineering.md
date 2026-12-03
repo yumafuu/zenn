@@ -7,10 +7,6 @@ published: false
 publication_name: "knowledgework"
 ---
 
-:::message
-タイトルは半分ギャグで、SRE っぽい言葉がちょいちょい出てきますが、中身は健康習慣の紹介と啓発です
-:::
-
 # はじめに
 
 お久しぶりです yuma です。パラダイムシフトど真ん中でどうお過ごしでしょうか？
